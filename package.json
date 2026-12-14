@@ -1,0 +1,29 @@
+{
+  "name": "deskbridge-mcp",
+  "version": "1.0.0",
+  "description": "A scoped local-file MCP server for Notion AI",
+  "scripts": {
+    "test": "node scripts/smoke.mjs && node scripts/smoke.mjs workspace",
+    "start": "tsx src/server.ts",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@hono/node-server": "^2.1.4",
+    "@modelcontextprotocol/server": "^2.3.1",
+    "hono": "^4.13.13",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}

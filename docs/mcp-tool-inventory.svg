@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="326" viewBox="0 0 900 326" role="img" aria-labelledby="title description">
+<title id="title">DeskBridge tool access</title><desc id="description">Read-only is the default with two tools. The expanded workspace profile is for local development only.</desc>
+<rect x="1" y="1" width="898" height="324" rx="22" fill="#f3f6fa" stroke="#d7e0ec"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="34" y="49" font-size="31" font-weight="700" fill="#10243c">DeskBridge tool access</text>
+<text x="35" y="80" font-size="16" fill="#3f546a">The server profile controls which tools are available to a client.</text>
+<rect x="34" y="104" width="404" height="150" rx="13" fill="#e0f3f5"/>
+<rect x="462" y="104" width="404" height="150" rx="13" fill="#fff0dd"/>
+<text x="54" y="135" font-size="14" font-weight="700" letter-spacing="1" fill="#205665">DEFAULT: READ-ONLY</text>
+<text x="482" y="135" font-size="14" font-weight="700" letter-spacing="1" fill="#6b4522">OPT-IN: LOCAL WORKSPACE</text>
+<g fill="#182d44" font-size="16">
+<text x="54" y="171" font-family="Consolas, Menlo, monospace">list_files</text>
+<text x="54" y="198" font-family="Consolas, Menlo, monospace">read_text_file</text>
+<text x="54" y="229" font-size="14">Visible files within the dedicated files/ folder</text>
+<text x="482" y="171">File edits, exports and audit tools</text>
+<text x="482" y="198">Optional integrations need separate setup</text>
+<text x="482" y="229" font-size="14">For local development only. Do not tunnel.</text>
+</g>
+<text x="35" y="290" font-size="15" font-weight="700" fill="#172e4a">Notion Tools &amp; Access adds agent-level choices; it is not a server permission boundary.</text>
+</g></svg>
