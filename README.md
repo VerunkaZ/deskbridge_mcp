@@ -4,7 +4,12 @@ Local file access for Notion AI via MCP. DeskBridge is a Windows-tested, self-ho
 
 ## Original tool inventory
 
-All 27 tools from the original setup, shown under their anonymized IDs in this repository. Only the two tools in the first row are available by default. The other tools are for the opt-in local `workspace` profile; some require separate configuration or approval. This inventory describes the server, not the permissions of a particular Notion agent.
+![Original DeskBridge inventory: 15 read tools and 12 write and control tools](docs/original-tool-inventory.svg)
+
+By default, DeskBridge exposes only `list_files` and `read_text_file`. The image shows the original inventory, not what a particular agent can access. The other tools require the local opt-in profile and may also need individual configuration or approval.
+
+<details>
+<summary>Tool IDs and profile requirements</summary>
 
 | Profile | Purpose | Tool IDs |
 | --- | --- | --- |
@@ -18,9 +23,9 @@ All 27 tools from the original setup, shown under their anonymized IDs in this r
 | Workspace + Whisper opt-in | Run local transcription jobs | `whisper_preflight`, `whisper_start`, `whisper_status`, `whisper_stop` |
 | Workspace + maintenance opt-in | Use the gated maintenance pilot | `maintenance_prepare`, `maintenance_execute`, `maintenance_status`, `maintenance_stop` |
 
-![DeskBridge: two tools in read-only mode; expanded controls are local-only](docs/mcp-tool-inventory.svg)
+See the [server profile diagram](docs/mcp-tool-inventory.svg) and [Notion permissions checklist](docs/README.md).
 
-See the [permissions checklist](docs/README.md) for what to verify in Notion.
+</details>
 
 ## Set up your own folder
 
