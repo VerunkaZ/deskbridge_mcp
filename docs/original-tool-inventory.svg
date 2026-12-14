@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="624" viewBox="0 0 900 624" role="img" aria-labelledby="title desc">
+<title id="title">MCP tool inventory</title><desc id="desc">The financial-advisor workspace server registers 15 read tools and 12 write and control tools. Actual agent settings and server restrictions are separate.</desc>
+<rect x="1" y="1" width="898" height="622" rx="24" fill="#f3f6fa" stroke="#d7e0ec"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="34" y="44" font-size="13" font-weight="700" letter-spacing="2" fill="#345879">FINANCIAL ADVISOR WORKSPACE</text>
+<text x="34" y="86" font-size="35" font-weight="700" fill="#10243c">MCP tool inventory</text>
+<text x="35" y="113" font-size="16" fill="#3f546a">Tools registered by the server, grouped as shown in the reference agent setup.</text><rect x="34" y="138" width="408" height="381" rx="15" fill="#ffffff" stroke="#d7e0ec"/><rect x="48" y="151" width="380" height="39" rx="8" fill="#e0f3f5"/><text x="61" y="176" font-size="13" font-weight="700" letter-spacing="0.8" fill="#235a67">READ TOOLS</text><text x="411" y="176" text-anchor="end" font-size="14" font-weight="700" fill="#235a67">15</text><text x="62" y="210" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">list_files</text>
+<text x="62" y="230.4" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">search_file_names</text>
+<text x="62" y="250.8" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">read_text_file</text>
+<text x="62" y="271.2" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">get_file_info</text>
+<text x="62" y="291.6" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">get_project_manifest</text>
+<text x="62" y="312" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">read_project_file_chunk</text>
+<text x="62" y="332.4" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">read_reference_file_chunk</text>
+<text x="62" y="352.79999999999995" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">list_notion_logs</text>
+<text x="62" y="373.2" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">read_notion_log</text>
+<text x="62" y="393.6" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">outlook_bridge_list</text>
+<text x="62" y="414" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">outlook_bridge_open</text>
+<text x="62" y="434.4" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">outlook_bridge_read</text>
+<text x="62" y="454.79999999999995" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">outlook_bridge_close</text>
+<text x="62" y="475.2" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">whisper_status</text>
+<text x="62" y="495.59999999999997" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">maintenance_status</text><rect x="458" y="138" width="408" height="381" rx="15" fill="#ffffff" stroke="#d7e0ec"/><rect x="472" y="151" width="380" height="39" rx="8" fill="#fff0dd"/><text x="485" y="176" font-size="13" font-weight="700" letter-spacing="0.8" fill="#6b4522">WRITE AND CONTROL TOOLS</text><text x="835" y="176" text-anchor="end" font-size="14" font-weight="700" fill="#6b4522">12</text><text x="486" y="210" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">create_directory</text>
+<text x="486" y="230.4" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">create_text_file</text>
+<text x="486" y="250.8" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">edit_text_file</text>
+<text x="486" y="271.2" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">move_trash</text>
+<text x="486" y="291.6" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">rename_entry</text>
+<text x="486" y="312" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">copy_reference_file</text>
+<text x="486" y="332.4" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">whisper_preflight</text>
+<text x="486" y="352.79999999999995" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">whisper_start</text>
+<text x="486" y="373.2" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">whisper_stop</text>
+<text x="486" y="393.6" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">maintenance_prepare</text>
+<text x="486" y="414" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">maintenance_execute</text>
+<text x="486" y="434.4" font-family="Consolas, Menlo, monospace" font-size="15" fill="#182d44">maintenance_stop</text><rect x="34" y="536" width="832" height="62" rx="12" fill="#e7edf5"/><text x="50" y="560" font-size="15" fill="#172e4a" font-weight="700">Available in code does not mean enabled for an agent.</text><text x="50" y="582" font-size="14" fill="#3f546a">Select what the agent may call in Tools &amp; Access. The server independently checks token and operation rules.</text></g></svg>
