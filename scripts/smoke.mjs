@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
-import { mkdtemp, mkdir, writeFile, rm } from 'node:fs/promises';
+import { mkdtemp, mkdir, writeFile, rm, realpath } from 'node:fs/promises';
 import { createServer } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -16,7 +16,8 @@ await new Promise((resolve, reject) => {
 });
 const { port } = reservation.address();
 await new Promise(resolve => reservation.close(resolve));
-const root = await mkdtemp(join(tmpdir(), 'mcp smoke custom root '));
+// Hosted Windows runners can expose Temp through a short-name or junction alias.
+const root = await realpath(await mkdtemp(join(tmpdir(), 'mcp smoke custom root ')));
 const token = randomBytes(32).toString('hex');
 let child;
 try {
