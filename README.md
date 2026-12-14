@@ -2,6 +2,26 @@
 
 Local file access for Notion AI via MCP. DeskBridge is a Windows-tested, self-hosted HTTP server for a dedicated workspace. By default it exposes only listing and bounded text reads under `files/`. An explicit local-development profile exposes the larger tool inventory. It is not the official Notion MCP server and does not sync Notion pages.
 
+## Original tool inventory
+
+All 27 tools from the original setup, shown under their anonymized IDs in this repository. Only the two tools in the first row are available by default. The other tools are for the opt-in local `workspace` profile; some require separate configuration or approval. This inventory describes the server, not the permissions of a particular Notion agent.
+
+| Profile | Purpose | Tool IDs |
+| --- | --- | --- |
+| Read-only (default) | Browse and read text | `list_files`, `read_text_file` |
+| Workspace only | Find and inspect files | `search_file_names`, `get_file_info` |
+| Workspace only | Manage files and folders | `create_directory`, `create_text_file`, `edit_text_file`, `rename_entry`, `move_trash` |
+| Workspace only | Read project exports | `get_project_manifest`, `read_project_file_chunk` |
+| Workspace only | Read and copy reference files | `read_reference_file_chunk`, `copy_reference_file` |
+| Workspace only | Read audit logs | `list_notion_logs`, `read_notion_log` |
+| Workspace + Outlook configuration | Read Outlook Bridge exports | `outlook_bridge_list`, `outlook_bridge_open`, `outlook_bridge_read`, `outlook_bridge_close` |
+| Workspace + Whisper opt-in | Run local transcription jobs | `whisper_preflight`, `whisper_start`, `whisper_status`, `whisper_stop` |
+| Workspace + maintenance opt-in | Use the gated maintenance pilot | `maintenance_prepare`, `maintenance_execute`, `maintenance_status`, `maintenance_stop` |
+
+![DeskBridge: two tools in read-only mode; expanded controls are local-only](docs/mcp-tool-inventory.svg)
+
+See the [permissions checklist](docs/README.md) for what to verify in Notion.
+
 ## Set up your own folder
 
 The core server was tested on Windows with Node.js 24.19.0. Python is only needed for optional modules. From PowerShell in the repository:
@@ -87,12 +107,6 @@ Follow the [official Notion setup guide](https://www.notion.com/help/mcp-connect
 3. Enable only `list_files` and `read_text_file` for the initial test and require manual approval. Do not enable write, log, Outlook, Whisper or maintenance tools for this test.
 4. Ask the agent to read `files/demo.txt` with `read_text_file`. Confirm that the tool ran and that the response contains the expected synthetic text. A connection badge alone does not verify a file read.
 5. On `401`, check the endpoint and bearer header; if tools do not appear, check admin approval, the exact `/mcp` path and whether both processes are running. After testing, disconnect the test agent and stop the tunnel.
-
-### Tool access
-
-![DeskBridge: two tools in read-only mode; expanded controls are local-only](docs/mcp-tool-inventory.svg)
-
-The diagram shows server profiles, not a particular agent’s permissions. See [the permissions checklist](docs/README.md) for what to verify in Notion.
 
 ### Remote access boundary
 
